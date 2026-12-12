@@ -1,3 +1,4 @@
+// table of two numbes
 #include<stdio.h>
 int printtable(int n);
 int main()
