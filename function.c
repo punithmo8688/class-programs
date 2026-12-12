@@ -1,5 +1,5 @@
 #include<stdio.h>
-int printtable(int n)
+int printtable(int n);
 int main()
 int n;
 printf("ENTER THE NUMBERR");
